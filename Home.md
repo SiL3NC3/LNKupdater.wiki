@@ -17,7 +17,7 @@ Then you should add "c:\Tools" as "Find" string and "d:\Tools" to the "Replace" 
 
 After clicking "REPLACE" button all listed files will be updated with search and replace and is updating the URL.
 
-_### Optional:_
+**Additional function:**
 All listed files can be removed with the "Delete Files" button.
 
 Njoy my first C# open source project. 
