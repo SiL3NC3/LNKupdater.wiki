@@ -20,7 +20,7 @@ After clicking "REPLACE" button all listed files will be updated with search and
 **Additional function:**
 All listed files can be removed with the "Delete Files" button.
 
-Download precompiled binaries [here](http://media4mation.com/downloads/LNKupdater/LNKupdater.zip)
+Download standalone EXECUTABLE [here](http://media4mation.com/downloads/LNKupdater/LNKupdater.zip)
 
 Njoy my first C# open source project. 
 
