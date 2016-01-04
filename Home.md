@@ -20,5 +20,7 @@ After clicking "REPLACE" button all listed files will be updated with search and
 **Additional function:**
 All listed files can be removed with the "Delete Files" button.
 
+
 Njoy my first C# open source project. 
+
 Hope it help you with your daily stuff. :)
