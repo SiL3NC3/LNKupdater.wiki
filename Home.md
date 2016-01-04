@@ -10,7 +10,7 @@ The Filename-Filter string is searched and the file will not be collected to the
 
 In the section "TargetURL" the Find and Replace string should be set.
 
-For example:
+**For example:**
 
 All existing links are pointing to c:\Tools\... and they should point to the new place d:\Tools\.
 Then you should add "c:\Tools" as "Find" string and "d:\Tools" to the "Replace" string.
